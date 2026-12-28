@@ -1,6 +1,6 @@
 ## Changelog
 
-### 0.1.0
+### 1.0.0
 
   * Initial release.
   * Added clock text to the HUD showing the in-game time, the real local time, or both.

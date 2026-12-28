@@ -35,4 +35,4 @@ All options take effect immediately, without a restart.
 * In-game time
   * The game's day runs from midnight (`00:00`) through sunrise (`06:00`), noon, and sunset (`18:00`).
 * Source
-  * The `ComfyLib` folder holds helper files copied from `redseiko/ComfyMods`, which is licensed under GPL-3.0.
+  * Licensed under GPL-3.0, as is `redseiko/ComfyMods`, from which the helper files in `ComfyLib` are copied.

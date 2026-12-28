@@ -27,3 +27,7 @@ A client-side Valheim mod that shows the time as text on the HUD. See [ComfyCloc
 | `Extensions/UnityExtensions.cs`      | `Pinnacle/ComfyLib/Extensions`, commit `9eafab8`    |
 | `UI/UIExtensions.cs`                 | `Pinnacle/ComfyLib/UI/Core`, commit `9eafab8`       |
 | `UI/PanelDragger.cs`                 | `SearsCatalog/ComfyLib/UI/Components`, 2026-10-11   |
+
+## License
+
+GPL-3.0, see [LICENSE](LICENSE).

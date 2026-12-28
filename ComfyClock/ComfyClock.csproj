@@ -69,6 +69,7 @@
   <ItemGroup>
     <None Update="CHANGELOG.md" ThunderstorePackage="true" />
     <None Update="icon.png" ThunderstorePackage="true" />
+    <None Include="../LICENSE" Link="LICENSE" ThunderstorePackage="true" />
     <None Update="manifest.json" ThunderstorePackage="true" />
     <None Update="README.md" ThunderstorePackage="true" />
   </ItemGroup>

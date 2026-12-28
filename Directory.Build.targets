@@ -1,0 +1,6 @@
+<Project>
+  <!-- This machine only: it has no .NET Framework 4.8 targeting pack, so the build takes one from NuGet. -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

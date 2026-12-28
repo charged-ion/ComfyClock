@@ -1,0 +1,10 @@
+{
+  "name": "ComfyClock",
+  "version_number": "0.1.0",
+  "author": "chargedmolecule",
+  "description": "Shows the in-game time, the real local time, or both as movable text on the HUD.",
+  "website_url": "",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}

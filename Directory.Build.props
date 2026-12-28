@@ -1,0 +1,8 @@
+<Project>
+  <!-- This machine only: BepInEx lives in an r2modman profile, not in the game folder. Override with -p:Name=value. -->
+  <PropertyGroup>
+    <GamePath Condition="'$(GamePath)' == ''">D:/SteamLibrary/steamapps/common/Valheim</GamePath>
+    <BepInExPath
+        Condition="'$(BepInExPath)' == ''">$(AppData)/r2modmanPlus-local/Valheim/profiles/ModDev/BepInEx</BepInExPath>
+  </PropertyGroup>
+</Project>

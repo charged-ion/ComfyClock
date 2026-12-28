@@ -9,6 +9,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyCopyright("Copyright © 2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
+[assembly: AssemblyMetadata("AI_Model_Vendor", "Anthropic")]
 
 [assembly: ComVisible(false)]
 [assembly: Guid("0CCCF6B0-AD0D-4B5B-ACAC-8283483B3D6C")]

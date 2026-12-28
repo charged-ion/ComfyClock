@@ -1,5 +1,9 @@
 ## Changelog
 
+### 1.0.1
+
+  * Added an `AI_Model_Vendor` assembly metadata attribute to the DLL.
+
 ### 1.0.0
 
   * Initial release.

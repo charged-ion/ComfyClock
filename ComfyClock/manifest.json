@@ -1,6 +1,6 @@
 {
   "name": "ComfyClock",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "author": "chargedmolecule",
   "description": "Shows the in-game time, the real local time, or both as movable text on the HUD.",
   "website_url": "https://github.com/charged-ion/ComfyClock",
